@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>💖 Valentine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <audio id="bgMusic" src="audio/song.mp3" preload="auto"></audio>
+  <body>
+    <div class="phone">
+      <!-- 1. Valentine -->
+      <div class="screen" id="screen-1">
+        <div class="big-heart">❤️</div>
+        <h1>С Днём Святого<br />Валентина</h1>
+        <p class="subtitle">Для самой особенной девушки</p>
+        <button onclick="goTo(2)">Next 💌</button>
+      </div>
+
+      <!-- 2. Memories -->
+      <div class="screen hidden" id="screen-2">
+        <h2>Our Memories 💞</h2>
+
+        <div class="photo-strip">
+          <img src="img/1.jpg" />
+          <img src="img/2.jpg" />
+          <img src="img/3.jpg" />
+        </div>
+
+        <button onclick="goTo(3)">Next ›</button>
+      </div>
+
+      <!-- 3. Song -->
+      <div class="screen hidden" id="screen-3">
+        <h2>Song for You 🎵</h2>
+        <p class="subtitle">This song always remind me of u.</p>
+
+        <iframe
+          style="border-radius: 16px"
+          src="https://open.spotify.com/embed/track/7BXqDVkdEF5wwDrQljlUTD"
+          width="100%"
+          height="380"
+          frameborder="0"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          loading="lazy"
+        >
+        </iframe>
+
+        <button onclick="goTo(4)">Next ›</button>
+      </div>
+
+      <!-- 4. Closed letter -->
+      <div class="screen hidden" id="screen-4">
+        <h2>I wrote a letter for you…</h2>
+
+        <div class="letter-closed" onclick="openLetter()">
+          <img src="img/envelope.jpg" alt="Letter" />
+          <span class="tap-text">Tap to open</span>
+        </div>
+      </div>
+
+      <!-- 5. Opened letter -->
+      <div class="screen hidden" id="screen-5">
+  <div class="letter-paper">
+    <p class="letter-text">
+      <strong>Солнышко моё,</strong><br><br>
+
+      Я хочу, чтобы ты знала, как много ты для меня значишь.<br>
+      Ты — моя радость, моя улыбка и моя маленькая принцесска.<br><br>
+
+      <strong>Зайка,</strong> с тобой даже самые обычные дни становятся особенными.<br>
+      Когда ты рядом — мне спокойно, тепло и хорошо, как дома.<br><br>
+
+      <strong>Кутенчик мой,</strong> я очень ценю каждую минуту с тобой, каждый взгляд, каждое слово.<br>
+      Ты делаешь меня счастливее просто тем, что ты есть.<br><br>
+
+      <span class="letter-signature">Навсегда твой ❤️</span>
+    </p>
+  </div>
+</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
